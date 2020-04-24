@@ -6,7 +6,7 @@ The basic **Quick Search** Is available at the top of each page of the CIF exten
 
 ## Descriptions
 
-This table has all detailed explanation for search required field
+This table has all detailed explanation for each required field
 
 | Field  | Description |
 | ------------- | --------------------- |
